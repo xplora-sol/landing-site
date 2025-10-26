@@ -1,0 +1,16 @@
+{
+  "name": "Xplora",
+  "short_name": "Xplora",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#6B3FB5",
+  "theme_color": "#6B3FB5",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
