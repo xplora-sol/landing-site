@@ -1593,16 +1593,6 @@
 
         // initial render
         renderQuests(QUESTS);
-
-        // filter
-        document.getElementById('quest-filter').addEventListener('input', function (e) {
-            const v = e.target.value.trim().toLowerCase();
-            if (!v) return renderQuests(QUESTS);
-            const filtered = QUESTS.filter(q => {
-                return (q.title || '').toLowerCase().includes(v) || (q.category || '').toLowerCase().includes(v) || (q.difficulty || '').toLowerCase().includes(v);
-            });
-            renderQuests(filtered);
-        });
     </script>
 </body>
 
